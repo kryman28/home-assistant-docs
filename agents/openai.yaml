@@ -1,0 +1,3 @@
+display_name: Home Assistant Docs
+short_description: Use official Home Assistant docs and GitHub sources.
+default_prompt: Use Home Assistant documentation and GitHub sources to help with this HA task.
